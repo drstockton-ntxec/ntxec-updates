@@ -12,6 +12,7 @@ For each district, writes to dist/<slug>/:
     index.html                archive page listing every issue built so far
 """
 
+import os
 import datetime as dt
 import html
 import json
@@ -24,7 +25,7 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).parent
 BRANDS = ROOT / "brands"
-DIST = ROOT / "dist"
+DIST = Path(os.environ.get("UPDATES_DIST") or ROOT / "dist")  # set UPDATES_DIST to the repo root to build straight into the published folders
 
 
 # ---------- content ----------
@@ -519,7 +520,7 @@ def main():
             "preheader": d_issue["preheader"],
         }, indent=2))
         (out_dir / "index.html").write_text(build_archive(b, out_dir), encoding="utf-8")
-        print(f"{b['district_name']}: {issue_dir.relative_to(ROOT)}  ->  {web_url}")
+        print(f"{b['district_name']}: {issue_dir}  ->  {web_url}")
         for c in changes:
             print(f"    customized: {c}")
         if not changes:

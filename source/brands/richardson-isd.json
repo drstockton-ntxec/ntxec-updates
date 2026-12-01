@@ -1,0 +1,26 @@
+{
+  "slug": "richardson-isd",
+  "district_name": "Richardson ISD",
+  "update_name": "Legislative Update",
+  "logo_url": "https://updates.ntxec.org/logos/richardson.png",
+  "logo_alt": "Richardson ISD",
+  "logo_width": 96,
+  "colors": {
+    "primary": "#1B3668",
+    "accent": "#005596",
+    "accent_text": "#005596",
+    "highlight": "#C41230",
+    "text": "#1F1F24",
+    "muted": "#5A5A66",
+    "rule": "#DEDDDE",
+    "band": "#F3F5F8"
+  },
+  "font_stack": "Arial, Helvetica, sans-serif",
+  "attribution": "",
+  "contact_line": "",
+  "web_base_url": "https://updates.ntxec.org/richardson-isd/",
+  "brand_source": "Richardson ISD colors as used on the NTXEC session dashboard: navy #1B3668, blue #005596, red #C41230, gray #DEDDDE.",
+  "notes": "Logo is a PNG rendered from the dashboard's SVG, because many email clients do not show SVG images. Hosted at updates.ntxec.org/logos/.",
+  "dashboard_url": "https://dashboard.ntxec.org/?d=richardson",
+  "dashboard_label": "View the 90th Session Bill Dashboard"
+}

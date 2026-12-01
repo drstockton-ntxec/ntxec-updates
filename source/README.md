@@ -4,6 +4,8 @@ One weekly master issue, published under each subscribing district's brand. Cont
 
 ## Weekly workflow
 
+The scheduled weekly runs follow `RUNBOOK.md`.
+
 1. Draft and finalize the master copy in the Claude Doc for that week.
 2. Save the final copy as `content/YYYY-MM-DD.md` (the Friday issue date), with front matter: `title`, `issue_date`, `week_label`, `preheader` (under 150 characters).
 3. Run `python3 build.py content/YYYY-MM-DD.md` to build every district, or add a slug to build one.
