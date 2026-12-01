@@ -7,6 +7,8 @@ Two scheduled runs produce each week's district Legislative Update. Danny sends 
 | Draft | Thursday afternoon | Research the week, write the master copy in a new Claude Doc, send Danny the link to review |
 | Publish | Friday early morning | Build every district from the doc as Danny left it, publish, send Danny the links and email files |
 
+The draft run starts at 4:14 PM Thursday and builds from that week's The Brief newsletter copy, which the Brief run creates at 3:46 PM. Its scheduled prompt says how; that replaces the separate research in steps 2 and 3 below unless the Brief copy is unavailable. The Brief's own Mailchimp HTML build spec is in `source/BRIEF_EMAIL_BUILD.md`.
+
 Issue date is the Friday. `week_label` is "Week of <that week's Monday>", for example issue 2026-12-04 is "Week of November 30, 2026".
 
 ## Setup for either run
