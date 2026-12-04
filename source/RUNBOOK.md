@@ -43,7 +43,7 @@ Issue date is the Friday. `week_label` is "Week of <that week's Monday>", for ex
    `UPDATES_DIST=$PWD python3 source/build.py source/content/YYYY-MM-DD.md`
    This builds every brand in `source/brands/` and refreshes each district's archive page. Per-district override files (`source/content/YYYY-MM-DD.<slug>.md`) apply automatically; review any `changes.txt`.
 5. Check every district built, every page has its dashboard button, and every bill link points to TLO. Commit ("Publish legislative updates for the week of ...") and push. Retry the push for a few minutes if GitHub returns 503. Confirm with `git ls-remote origin main`. updates.ntxec.org may not be reachable from the session; say so rather than claiming the live pages were checked.
-6. Send Danny (SendUserMessage, then SendUserFile): each district's web link, `https://updates.ntxec.org/<slug>/YYYY-MM-DD/`, and its `email.html` and `email.txt`, plus any open suggestions or comments that were left out.
+6. Send Danny (SendUserMessage, then SendUserFile): each district's web link, `https://updates.ntxec.org/<slug>/YYYY-MM-DD/`, and its `email.html` and `email.txt`, plus any open suggestions or comments that were left out. Send the email files as copies renamed with the district's name, `<District name> Legislative Update YYYY-MM-DD.html` and `.txt` (for example `Dallas ISD Legislative Update 2026-12-04.html`), made outside the repo. The published files keep the names `email.html` and `email.txt`.
 
 ## Districts
 
