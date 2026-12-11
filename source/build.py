@@ -253,6 +253,16 @@ def style_for_email(body_html, b):
     return str(soup)
 
 
+GENERIC_DASHBOARD = re.compile(r"\]\(https?://dashboard\.ntxec\.org/?\)")
+
+
+def localize_dashboard_links(md, b):
+    """Point plain dashboard.ntxec.org links in the master copy at this district's own dashboard."""
+    if not b.get("dashboard_url"):
+        return md
+    return GENERIC_DASHBOARD.sub(lambda m: f"]({b['dashboard_url']})", md)
+
+
 def dashboard_label(b):
     return b.get("dashboard_label") or "View the Bill Dashboard"
 
@@ -499,6 +509,7 @@ def main():
         ov = load_overrides(issue, b["slug"])
         if ov:
             d_issue["body_md"], d_issue["preheader"], changes = apply_overrides(issue, ov, b)
+        d_issue["body_md"] = localize_dashboard_links(d_issue["body_md"], b)
         base = b["web_base_url"].rstrip("/") + "/"
         web_url = f"{base}{issue['issue_date']}/"
         out_dir = DIST / b["slug"]

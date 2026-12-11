@@ -13,7 +13,7 @@ BILLS BY THE NUMBERS
   149  |  Education-related bills rated medium impact
   217  |  Education-related bills rated low impact
 
-Counts as of December 11. Impact ratings estimate how much each bill would affect school district operations, budgets, or staff. Every education-related bill is listed at dashboard.ntxec.org (https://dashboard.ntxec.org).
+Counts as of December 11. Impact ratings estimate how much each bill would affect school district operations, budgets, or staff. Every education-related bill is listed at dashboard.ntxec.org (https://dashboard.ntxec.org/?d=richardson).
 
 THIS WEEK AT THE CAPITOL
 ------------------------
