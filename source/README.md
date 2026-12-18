@@ -9,6 +9,7 @@ The scheduled weekly runs follow `RUNBOOK.md`.
 1. Draft and finalize the master copy in the Claude Doc for that week.
 2. Save the final copy as `content/YYYY-MM-DD.md` (the Friday issue date), with front matter: `title`, `issue_date`, `week_label`, `preheader` (under 150 characters).
 3. Run `python3 build.py content/YYYY-MM-DD.md` to build every district, or add a slug to build one.
+   Then run `python3 build_pdf.py YYYY-MM-DD` for each district's PDF. It needs Playwright's Chromium and loads logos from the repo (`logos/`), so keep a copy of every district's logo there.
 4. Publish `dist/` to the host for updates.ntxec.org.
 5. Send each district its handoff: the web link for the board PDF, plus `email.html` and `email.txt` for when the district sends it.
 
@@ -19,6 +20,7 @@ The scheduled weekly runs follow `RUNBOOK.md`.
 | `dist/<slug>/<date>/index.html` | Web version. This is the link that goes in the board PDF. |
 | `dist/<slug>/<date>/email.html` | Send-ready email: inline styles, table layout, hidden preheader. |
 | `dist/<slug>/<date>/email.txt` | Plain-text version for platforms that need one. |
+| `dist/<slug>/<date>/update.pdf` | Printable PDF (US Letter), made by `build_pdf.py` after `build.py`. |
 | `dist/<slug>/index.html` | Archive of every issue for that district. |
 
 Web pages are marked `noindex` so search engines skip them.
