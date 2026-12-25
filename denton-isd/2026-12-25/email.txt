@@ -1,0 +1,107 @@
+DENTON ISD LEGISLATIVE UPDATE
+Week of December 21, 2026
+December 25, 2026
+View online: https://updates.ntxec.org/denton-isd/2026-12-25/
+
+BILLS BY THE NUMBERS
+--------------------
+
+  Figure  |  Label
+  2,175  |  Bills and joint resolutions filed for the 90th Legislature
+  471  |  Education-related bills
+  79  |  Education-related bills rated high impact
+  175  |  Education-related bills rated medium impact
+  217  |  Education-related bills rated low impact
+
+Counts as of December 24. Impact ratings estimate how much each bill would affect school district operations, budgets, or staff. Every education-related bill is listed at dashboard.ntxec.org (https://dashboard.ntxec.org/?d=denton).
+
+THIS WEEK AT THE CAPITOL
+------------------------
+
+Lawmakers have now filed 2,175 bills and joint resolutions for the 90th Legislature, which convenes January 12. Of those, 471 address public education, and 25 of them were filed since the last update. This week’s filings address how the state counts students for funding, prekindergarten, the bilingual education allotment, homestead appraisals, and leave for school employees.
+
+No legislative committees met on public education this week. The Senate Committee on Education K-16 released its interim report, which sets out its recommendations on the study topics, called interim charges, that the Lieutenant Governor assigned it in 2026.
+
+SENATE INTERIM REPORT
+---------------------
+
+Between sessions, committees study assigned topics and report recommendations to the full Legislature before it convenes. The recommendations in the Senate Committee on Education K-16 interim report (https://lrl.texas.gov/scanned/interim/89/ED83.pdf) include:
+
+- Prohibiting public schools and open-enrollment charter schools from contracts, partnerships, or gifts involving foreign adversaries designated by federal or state authorities, and requiring public disclosure of foreign gifts, grants, and contracts.
+- Increasing funding for Texas Education Freedom Accounts, expanding the number of participating schools and providers, and streamlining verification for students with disabilities.
+- Requiring school districts with sustained enrollment declines to adopt a plan to right-size their facilities, with public input.
+- Setting a minimum number of instructional days for school districts that operate four-day weeks, phased in, with annual reporting.
+- Keeping the Teacher Retention Allotment, continuing to expand the Teacher Incentive Allotment, and requiring annual reporting from the Texas Education Agency (TEA) on teacher pay and retention.
+- Barring Districts of Innovation from exempting themselves from the parent grievance process in SB 12 (2025), requiring local library advisory councils statewide under SB 13 (2025), and funding more investigators for educator misconduct cases under SB 571 (2025).
+
+The report is a set of recommendations. Any of these changes would require a bill passed in the coming session.
+
+SCHOOL FINANCE
+--------------
+
+Enrollment funding. HB 1572 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1572) (Garibay) would fund school districts based on average enrollment instead of average daily attendance. Today, the state counts students for most formula funding by how many attend each day, so absences reduce funding. Under the bill, the Commissioner would estimate each district’s average enrollment from its total enrollment on the last Friday of October and the last Friday of March. The change would apply throughout the school finance formulas, including the measure of property wealth per student, beginning September 1, 2027. HB 1361 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1361) (Sethi), filed earlier, would also move funding to average enrollment.
+
+Prekindergarten. Today, the state counts a prekindergarten student at one-half of average daily attendance, whether the program runs a half day or a full day. HB 1569 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1569) (Garibay) would count full-day prekindergarten students at full attendance, beginning September 1, 2027. HB 1606 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1606) (Bhojani) would make the same funding change and would also require every prekindergarten class to run a full day and meet the state’s high-quality program standards. A school district would have to offer prekindergarten once it identifies 15 or more children who are at least three years old, rather than 15 or more eligible four-year-olds as now, and the current eligibility requirements would be repealed, beginning in 2027-28.
+
+Bilingual education. HB 1571 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1571) (Garibay) would raise the bilingual education allotment for emergent bilingual students in bilingual or special language programs from 0.1 to 0.15 times the basic allotment, the rate already paid for those students in dual language immersion programs. At the current basic allotment of $6,205, that is an increase from about $621 to about $931 per student in average daily attendance, beginning September 1, 2027.
+
+PROPERTY TAXES
+--------------
+
+Homestead appraisal cap. HB 1619 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1619) and HJR 94 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR94) (Buckley) would lower the limit on yearly increases in a homestead’s appraised value from 10% to 3%. Voters would decide the amendment on November 2, 2027, and if they approve it, the lower limit would take effect January 1, 2028.
+
+Local option homestead exemption. A taxing unit, including a school district, may exempt a percentage of each homestead’s value, up to 20%, with a minimum exemption of $5,000. SB 537 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB537) and SJR 18 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SJR18) (Cook) would remove the 20% limit and keep the $5,000 minimum. Voters would decide the amendment on November 2, 2027, and the change would take effect January 1, 2028.
+
+Inherited homes. Today, the homestead appraisal limit ends when neither the owner nor the owner’s spouse or surviving spouse qualifies for the homestead exemption. SB 591 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB591) and SJR 19 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SJR19) (Miles) would continue the limit for the first heir who acquires the home and qualifies it as a homestead. Voters would decide the amendment on November 2, 2027.
+
+Value limitation agreements. Under the Jobs, Energy, Technology, and Innovation program created by HB 5 (2023), a school district, the Governor, and a business can agree to limit the taxable value of a new project for school district maintenance and operations taxes. SB 582 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB582) (Miles) would require new agreements to obligate the business to provide child care for each full-time employee at the project, through an on-site or contracted licensed center or by paying at least 50% of the cost. The requirement would begin the year after the project reports 100 or more jobs and would apply to agreements made on or after September 1, 2027.
+
+EDUCATORS
+---------
+
+Leave. SB 551 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB551) (Menéndez) would give every school district employee at least two days of paid wellness leave each year, in addition to other leave. The days would not accumulate, and districts could not require documentation to use them. SB 564 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB564) (Menéndez) would give each classroom teacher at least two days of paid leave to testify at a public hearing of a local, state, or federal governmental body. Both would begin in 2027-28.
+
+Teacher preparation. SB 536 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB536) (Rehmet) would raise the number of teacher candidates for whom some school districts can receive the Preparing and Retaining Educators through Partnership (PREP) allotment each year. A district where a majority of students are educationally disadvantaged, or that is under a state intervention or sanction, could receive it for up to 80 candidates in two of the allotment’s categories, rather than 40, beginning September 1, 2027.
+
+SPECIAL EDUCATION
+-----------------
+
+SB 548 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB548) (Menéndez) would require the admission, review, and dismissal (ARD) committee for a child with autism to consider each research-based autism strategy identified in Commissioner rules and decide whether to include it in the child’s individualized education program. If the committee rejects a strategy, it would record the reason in writing. School districts would give parents written information on the strategies at least seven days before each ARD meeting, translated when the parent does not speak English, beginning in 2027-28.
+
+STUDENT HEALTH AND SAFETY
+-------------------------
+
+Bleeding control. State law requires school districts and charter schools to keep bleeding control stations and to train staff and students in grade seven and above to use them. HB 1607 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1607) (Gervin-Hawkins) would lower the grade for student instruction to grade five, let parents opt their child out in writing, and require a school counselor or other behavioral health professional to be present for instruction in grades five and six, without graphic images. Each station would also add an emergency alerting device that sends location alerts to 9-1-1 and school police when opened, beginning in 2027-28.
+
+ACCOUNTABILITY
+--------------
+
+HB 1622 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1622) (Ward Johnson) would require TEA to report to the Legislature when the Commissioner orders a campus closed for low performance, including plans for displaced students or the building and the closure timeline. TEA would also report the results of a campus turnaround plan once the campus earns an acceptable rating, beginning September 1, 2027.
+
+GOVERNANCE AND OPERATIONS
+-------------------------
+
+Meeting broadcasts. SB 545 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB545) (Hall) would require a governmental body, including a school board, that broadcasts an open meeting to carry all audio from call to order until adjournment. The body could not mute, lower, or interrupt public testimony in the live broadcast or the archived recording, beginning September 1, 2027.
+
+Property insurance. SB 563 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB563) (Menéndez) would direct the State Office of Risk Management and TEA to study the cost of insuring public school buildings and recommend a statewide strategy to lower it. School districts and charter schools would report each building’s insurable value, 10 years of property damage costs, insurance costs, and repair protocols. The report would be due September 1, 2028.
+
+CURRICULUM AND INSTRUCTION
+--------------------------
+
+HB 1617 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1617) (Buckley) would bar the Commissioner and TEA from requiring a school district to use a specific vendor or method to print or ship the state’s open education resource instructional materials, or from restricting a district from printing them with its own resources.
+
+EDUCATION SAVINGS ACCOUNTS AND SCHOOL CHOICE
+--------------------------------------------
+
+Applications. The Comptroller announced (https://gsmglobalnews.com/article/d20261223-sub14441-txtefa1.html) on December 23 that applications and recertifications for 2027-28 Texas Education Freedom Accounts passed 100,000 two weeks after the window opened. The window closes March 4. The State Auditor’s Office is reviewing eligibility decisions and program processes, and an outside firm will review purchases in 2027.
+
+Athletic transfers. HB 1568 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1568) (Gervin-Hawkins) would let a high school student transfer once to another school district for athletic participation, with the written agreement of the parent and the receiving district. The University Interscholastic League could not penalize the student or the district for the transfer, beginning in 2027-28.
+
+WHAT’S NEXT
+-----------
+
+No legislative hearings on public education are posted before the 90th Legislature convenes January 12.
+
+View the 90th Session Bill Dashboard: https://dashboard.ntxec.org/?d=denton
+
+--
